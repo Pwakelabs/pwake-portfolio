@@ -1,1 +1,2 @@
+# Non-forced: existing static files, including /robots.txt, take precedence.
 /* /index.html 200
